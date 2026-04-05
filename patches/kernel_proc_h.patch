@@ -1,0 +1,17 @@
+--- a/kernel/proc.h
++++ b/kernel/proc.h
+@@ -104,6 +104,14 @@ struct proc {
+   struct file *ofile[NOFILE];  // Open files
+   struct inode *cwd;           // Current directory
+   char name[16];               // Process name (debugging)
++
++  // GreenXV6: per-process energy accounting (Feature 2)
++  // Counts the number of timer-tick intervals this process
++  // has been scheduled. Used to approximate CPU energy usage.
++  uint64 energy_ticks;
++
++  // GreenXV6: eco scheduling skip counter (Feature 3)
++  // When eco_mode is enabled, high-energy processes accumulate
++  // skip credits that cause the scheduler to bypass them.
++  int eco_skip;
+ };
