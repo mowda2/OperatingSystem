@@ -17,15 +17,11 @@ An extension of [xv6-riscv](https://github.com/mit-pdos/xv6-riscv) that makes CP
 # 1. Install dependencies (Ubuntu/Debian)
 sudo apt-get install gcc-riscv64-unknown-elf qemu-system-riscv
 
-# 2. Clone xv6
-git clone https://github.com/mit-pdos/xv6-riscv.git
-cd xv6-riscv
+# 2. Clone this repository
+git clone https://github.com/mowda2/OperatingSystem.git
+cd OperatingSystem
 
-# 3. Apply GreenXV6 patches
-git clone https://github.com/YOUR_REPO/greenxv6.git
-bash greenxv6/apply.sh .
-
-# 4. Build and run
+# 3. Build and run
 make clean && make qemu
 ```
 
