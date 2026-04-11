@@ -14,6 +14,9 @@
 #ifndef SENSORAGG_H
 #define SENSORAGG_H
 
+#include "types.h"
+#include "spinlock.h"
+
 #define SENSOR_BUF_SIZE  16      // number of readings in the circular buffer
 #define SENSOR_TYPE_TEMP    0    // temperature reading (simulated, in tenths of °C)
 #define SENSOR_TYPE_ENERGY  1    // energy usage reading (simulated, in mW)

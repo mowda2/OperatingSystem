@@ -9,12 +9,6 @@
 #include "kernel/stat.h"
 #include "user/user.h"
 
-struct sensor_snapshot {
-  int avg_temp;
-  int avg_energy;
-  int avg_air;
-  int total_readings;
-};
 
 static void print_snapshot(struct sensor_snapshot *s) {
   printf("\n=== GreenXV6 Sensor Dashboard ===\n");
@@ -74,9 +68,10 @@ int main(int argc, char *argv[]) {
       }
       printf("\033[2J\033[H");   // ANSI clear screen
       print_snapshot(&snap);
-      sleep(10);   // refresh every ~1 second
+      pause(10);   // refresh every ~1 second
     }
   }
 
   exit(0);
 }
+
