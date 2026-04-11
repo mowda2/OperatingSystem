@@ -41,7 +41,7 @@ int main(void) {
       if(writesensor(SENSOR_TYPE_TEMP, temp) == 0) {
         printf("[TempSensor] %d.%d °C\n", temp/10, temp%10);
       }
-      sleep(10);  // write every ~1 second
+      pause(10);  // write every ~1 second
     }
     printf("[TempSensor] Done.\n");
     exit(0);
@@ -58,7 +58,7 @@ int main(void) {
       if(writesensor(SENSOR_TYPE_ENERGY, mw) == 0) {
         printf("[EnergyMeter] %d mW\n", mw);
       }
-      sleep(10);
+      pause(10);
     }
     printf("[EnergyMeter] Done.\n");
     exit(0);
@@ -78,7 +78,7 @@ int main(void) {
                                         "Sensitive";
         printf("[AirSensor] AQI %d (%s)\n", aqi, level);
       }
-      sleep(10);
+      pause(10);
     }
     printf("[AirSensor] Done.\n");
     exit(0);
